@@ -1,0 +1,6 @@
+{
+  "name": "The Barbers Pro",
+  "description": "Le salon de coiffure et barbier premium à Lille - Redéfinissez votre style dans un espace moderne et raffiné.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
